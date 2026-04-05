@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrainSpark - Duolingo for General Knowledge</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: linear-gradient(135deg, #1a1a3e 0%, #2d1b69 50%, #0d3b7a 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 60px auto;
+            text-align: center;
+        }
+        .icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 42px;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+        .tagline {
+            font-size: 18px;
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 40px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+        .feature {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: left;
+        }
+        .feature-icon {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        .feature h3 {
+            font-size: 15px;
+            color: #fff;
+            margin-bottom: 4px;
+        }
+        .feature p {
+            font-size: 13px;
+            color: rgba(255,255,255,0.6);
+        }
+        .links {
+            margin-top: 40px;
+        }
+        .links a {
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+            font-size: 14px;
+            margin: 0 16px;
+        }
+        .links a:hover {
+            color: rgba(255,255,255,0.8);
+        }
+        .copyright {
+            margin-top: 40px;
+            font-size: 13px;
+            color: rgba(255,255,255,0.3);
+        }
+        @media (max-width: 480px) {
+            .features { grid-template-columns: 1fr; }
+            h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">🧠</div>
+        <h1>BrainSpark</h1>
+        <p class="tagline">Duolingo for General Knowledge</p>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🔥</div>
+                <h3>Daily Streaks</h3>
+                <p>Build a learning habit with daily streaks</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">⭐</div>
+                <h3>Earn XP</h3>
+                <p>Level up across 21 subjects</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🧪</div>
+                <h3>Smart Review</h3>
+                <p>Spaced repetition for lasting knowledge</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📊</div>
+                <h3>Track Progress</h3>
+                <p>See your mastery grow over time</p>
+            </div>
+        </div>
+
+        <div class="links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Use</a>
+        </div>
+
+        <p class="copyright">&copy; 2026 Somesh Arora. All rights reserved.</p>
+    </div>
+</body>
+</html>
